@@ -1,0 +1,26 @@
+{% extends "!layout.html" %}
+
+{# Dark mode only: ignore any light mode saved by the browser. #}
+{%- block extrahead %}
+{{ super() }}
+<script>
+  document.documentElement.dataset.mode = "dark";
+  document.documentElement.dataset.theme = "dark";
+</script>
+{%- endblock extrahead %}
+
+{# Banner below the top bar, on the home page only. #}
+{% block docs_navbar %}
+{{ super() }}
+{% if pagename == root_doc %}
+<div class="lab-banner">
+  <div class="lab-banner__inner bd-page-width">
+    <div class="lab-banner__box">
+      <p class="lab-banner__group">Cortés-Peña Research Group</p>
+      <p class="lab-banner__title">Phenomena-Oriented<br>Systems Engineering Laboratory</p>
+      <p class="lab-banner__motto">Study the physics. Engineer the system.</p>
+    </div>
+  </div>
+</div>
+{% endif %}
+{% endblock docs_navbar %}
