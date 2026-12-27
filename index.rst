@@ -18,7 +18,7 @@ and decision-making.
 
 .. image:: images/lab_overview.png
    :class: only-dark
-   :width: 652
+   :width: 880
    :align: center
 
 `BioSTEAM <https://biosteam.readthedocs.io/en/latest/>`_\ —an open-source
@@ -30,7 +30,7 @@ academia, industry, and government settings.
 
 .. figure:: images/demo_dark.gif
    :class: only-dark
-   :width: 495
+   :width: 660
    :align: center
 
    BioSTEAM includes over 20,000 chemicals in the databank. You can create

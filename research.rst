@@ -6,7 +6,7 @@ Prioritization of biomanufacturing/biorefining technologies for sustainable food
 
 .. image:: images/research_prioritization.png
    :class: only-dark
-   :width: 780
+   :width: 1040
    :align: center
 
 There exist a portfolio of biomanufacturing/biorefining technologies that have
@@ -23,7 +23,7 @@ Advancing the optimization of separation systems through hybrid modeling
 
 .. image:: images/hybrid_modeling.png
    :class: only-dark
-   :width: 780
+   :width: 1040
    :align: center
 
 The cost of separations is a critical bottleneck for a range of industries,
@@ -42,7 +42,7 @@ Advancing process simulation by leveraging the topology of phenomenological equa
 
 .. image:: images/process_simulation.png
    :class: only-dark
-   :width: 630
+   :width: 860
    :align: center
 
 Simulating a production process is computationally intensive, it can take
