@@ -25,7 +25,7 @@ Editing the website
 
 Each page is a text file written in reStructuredText:
 
-* ``index.rst``: home page (Vision)
+* ``index.rst``: home page
 * ``research.rst``: Research
 * ``team.rst``: Team
 * ``openings.rst``: Openings

@@ -4,7 +4,6 @@ Vision
 .. toctree::
    :hidden:
 
-   Vision <self>
    research
    team
    openings
