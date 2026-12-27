@@ -1,9 +1,9 @@
 Cortés-Peña Research Group website
 ==================================
 
-Source of the website of the Cortés-Peña Research Group, the
-Phenomena-Oriented Systems Engineering Laboratory at the National University
-of Singapore.
+Source of the `website of the Cortés-Peña Research Group
+<https://yoelcortes.github.io/cortespenalab/>`_, the Phenomena-Oriented
+Systems Engineering Laboratory at the National University of Singapore.
 
 The website is built with `Sphinx <https://www.sphinx-doc.org>`_ and the
 `PyData Sphinx Theme <https://pydata-sphinx-theme.readthedocs.io>`_, the same
